@@ -5,6 +5,15 @@ The following tools will make editing the config as easy as possible:
 - [VSCode](https://code.visualstudio.com/download) - File editor, allows easy editing of files.
 - [Git](https://git-scm.com/) - Version control system, ensure that changes are tracked and enables syncing with GitHib.
 
+### Git user configuration
+
+Run the following commands from a terminal window in VSCode, or from your command prompt (cmd/PowerShell):
+
+```cmd
+git config --global user.email "YOUREMAIL@DOMAIN.COM"
+git config --global user.name "YOUR NAME"
+```
+
 ##  Process to enable automatic deployment for a DayZ Nitrado server from your github repo.
 
 1. Create your repo (or clone this template repo and replace the server files with your own).
