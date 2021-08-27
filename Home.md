@@ -1,4 +1,11 @@
-###  Process to enable automatic deployment for a DayZ Nitrado server from your github repo.
+## Install tools
+
+The following tools will make editing the config as easy as possible:
+
+- [VSCode](https://code.visualstudio.com/download) - File editor, allows easy editing of files.
+- [Git](https://git-scm.com/) - Version control system, ensure that changes are tracked and enables syncing with GitHib.
+
+##  Process to enable automatic deployment for a DayZ Nitrado server from your github repo.
 
 1. Create your repo (or clone this template repo and replace the server files with your own).
 1. Ensure the server files are uploaded to a subfolder in the repo, it's best if this subfolder matches the name of the folder on the server (dayzOffline.chernarusplus):  
