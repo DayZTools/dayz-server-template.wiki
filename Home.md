@@ -7,7 +7,7 @@ The following tools will make editing the config as easy as possible:
 
 ### Git user configuration
 
-Run the following commands from a terminal window in VSCode, or from your command prompt (cmd/PowerShell):
+Run the following commands from a terminal window in VSCode, or from your command prompt (cmd/PowerShell). These commands do not respond when successful.
 
 ```cmd
 git config --global user.email "YOUREMAIL@DOMAIN.COM"
